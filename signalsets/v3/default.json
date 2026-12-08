@@ -221,7 +221,7 @@
 { "hdr": "DA11", "rax": "11", "dbg": true, "cmd": {"22": "2666"}, "freq": 5,
   "signals": [
     {"id": "CSX_ENG_OIL_LEVEL", "path": "Engine", "fmt": {"bix": 48,  "len": 8, "max": 127.5,             "div": 2,             "unit": "millimeters" }, "name": "Engine oil level"},
-    {"id": "CSX_EOT",           "path": "Engine", "fmt": {"bix": 88,  "len": 8, "max": 215,   "min": -40,           "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature"},
+    {"id": "CSX_EOT",           "path": "Engine", "fmt": {"bix": 88,  "len": 8, "max": 215,   "min": -40,           "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature",             "suggestedMetric": "engineOilTemperature"},
     {"id": "CSX_EOT_VAR_2",     "path": "Engine", "fmt": {"bix": 112, "len": 8, "max": 215,   "min": -40,           "add": -40, "unit": "celsius"     }, "name": "Engine oil temperature,, variant 2"}
   ]},
 { "hdr": "DA11", "rax": "11", "dbg": true, "cmd": {"22": "266C"}, "freq": 1,
@@ -235,7 +235,7 @@
   ]},
 { "hdr": "DA1D", "rax": "1D", "cmd": {"22": "2201"}, "freq": 1, "dbgfilter": { "to": 2006, "from": 2008 },
   "signals": [
-    {"id": "CSX_ATF_T", "path": "Transmission", "fmt": {"bix": 208, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Automatic transmission fluid temperature"}
+    {"id": "CSX_ATF_T", "path": "Transmission", "fmt": {"bix": 208, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Automatic transmission fluid temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
 { "hdr": "DA1D", "rax": "1D", "dbg": true, "cmd": {"22": "2203"}, "freq": 1,
   "signals": [
